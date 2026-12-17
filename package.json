@@ -20,7 +20,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@qqilihq/changelog-keeper": "0.1.0-beta.3",
+    "@qqilihq/changelog-keeper": "1.0.0",
     "@types/node": "^22",
     "@vitest/coverage-v8": "^4.1.11",
     "@vitest/eslint-plugin": "^1.6.28",
