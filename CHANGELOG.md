@@ -11,6 +11,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Require at least Node.js 22
 
+### Changed
+
+- Also works with MongoDB driver v7
+
 ## [5.1.0] - 2023-11-02
 
 ### Changed
