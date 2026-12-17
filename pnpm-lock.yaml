@@ -12,8 +12,8 @@ importers:
         specifier: ^10.0.1
         version: 10.0.1(eslint@10.2.0(jiti@2.7.0)(supports-color@7.1.0))
       '@qqilihq/changelog-keeper':
-        specifier: 0.1.0-beta.3
-        version: 0.1.0-beta.3
+        specifier: 1.0.0
+        version: 1.0.0
       '@types/node':
         specifier: ^22
         version: 22.20.5
@@ -418,8 +418,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@qqilihq/changelog-keeper@0.1.0-beta.3':
-    resolution: {integrity: sha512-b/1/qyftTr0MwSKLUb/0gEkgw8HOpJoElsRSyOMe0vMeXKW1we2CNNMx3EfF1H1mStbtkJHvz77OrG0s4f9WLg==}
+  '@qqilihq/changelog-keeper@1.0.0':
+    resolution: {integrity: sha512-V67gHd86HClLIn6qSoQyFaekdLzzdicyvBo1/0gv3UAiytPQmUqq+kiDFdNw3UEYDUn/Qo1PcfOfmdCsr9W1Mw==}
     engines: {node: '>=22.12'}
     hasBin: true
 
@@ -2046,7 +2046,7 @@ snapshots:
   '@oxc-resolver/binding-win32-x64-msvc@11.24.2':
     optional: true
 
-  '@qqilihq/changelog-keeper@0.1.0-beta.3':
+  '@qqilihq/changelog-keeper@1.0.0':
     dependencies:
       marked: 18.2.1
       semver: 7.8.6
