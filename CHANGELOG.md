@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [6.0.0] - 2026-12-18
+
 ### Breaking
 
 - Require at least Node.js 22
@@ -81,7 +83,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [1.0.0] - 2018-11-30
 
-[unreleased]: https://github.com/NodePit/node-migrate-state-store-mongodb/compare/v5.1.0...HEAD
+[unreleased]: https://github.com/NodePit/node-migrate-state-store-mongodb/compare/v6.0.0...HEAD
+[6.0.0]: https://github.com/NodePit/node-migrate-state-store-mongodb/compare/v5.1.0...v6.0.0
 [5.1.0]: https://github.com/NodePit/node-migrate-state-store-mongodb/compare/v5.0.0...v5.1.0
 [5.0.0]: https://github.com/NodePit/node-migrate-state-store-mongodb/compare/v4.0.0...v5.0.0
 [4.0.0]: https://github.com/NodePit/node-migrate-state-store-mongodb/compare/v3.1.0-beta.0...v4.0.0
