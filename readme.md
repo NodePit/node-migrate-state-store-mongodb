@@ -59,6 +59,13 @@ import { MongoStateStore, synchronizedUp } from '@nodepit/migrate-state-store-mo
 await synchronizedUp({ stateStore: mongoStateStore });
 ```
 
+While a migration runs, its instance renews the lock. If the instance dies, for example because it’s killed or runs out of memory, the lock expires and another instance takes it over. Two options control this:
+
+- `lockLeaseMs`: how long the lock stays valid without renewal; it’s renewed every third of this time. Default: one minute. A migration that blocks the event loop for longer than this (for example with heavy synchronous work) can lose the lock, and then another instance may start migrating at the same time. Choose the lease longer than that.
+- `lockTimeoutMs`: how long to wait for the lock before failing with an error that names the lock collection. Default: wait forever.
+
+Expiry is checked on the MongoDB server’s clock, which needs MongoDB 4.2 or newer.
+
 ## CLI Usage
 
 Alternatively, you can also pass the store on the `migrate` CLI using the `--store` flag. For that, create a a file which has as default export a configured subclass with a zero-arg constructor of the `MongoStateStore`. See [here](https://github.com/NodePit/node-migrate-state-store-mongodb/issues/9#issuecomment-658018332) for details. You can then call `migrate up --store=./my-store.js`. Locking is not available in this case.
