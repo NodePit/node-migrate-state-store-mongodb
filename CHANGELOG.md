@@ -7,6 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Options `lockLeaseMs` and `lockTimeoutMs` for the migration lock; see the readme
+
+### Fixed
+
+- The migration lock no longer stays taken forever if its holder dies: the holder renews it while migrating, and other instances take it over once it expires ([#65](https://github.com/NodePit/node-migrate-state-store-mongodb/issues/65)). A lock taken by an older version, which has no expiry, is taken over one hour after it was created.
+- If acquiring the lock fails, the lock is no longer released, as it may be held by another instance
+- An instance releases the lock only if it still holds it
+
+### Changed
+
+- The migration lock requires MongoDB 4.2 or newer
+
 ## [6.0.0] - 2026-12-18
 
 ### Breaking
